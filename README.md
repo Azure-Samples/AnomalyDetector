@@ -1,5 +1,8 @@
 # Anomaly Detector Samples
 
+> [!IMPORTANT]
+> **This repository is retired and archived.** Azure AI Anomaly Detector retired on October 1, 2026, and these samples are no longer maintained or supported. The code is kept read-only for reference.
+
 This repository contains API samples and SDK samples for [Anomaly Detector service](https://aka.ms/anomalydetector). Anomaly Detector enables you to monitor and find abnormalities in your time series data by automatically identifying and applying the correct statistical models, regardless of industry, scenario, or data volume.
 
 ## What's new?
